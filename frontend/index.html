@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CampusSphere AI — Intelligent Campus Operating System</title>
+  <link rel="stylesheet" href="/styles/tokens.css" />
+  <link rel="stylesheet" href="/styles/app.css" />
+</head>
+<body>
+  <a class="skip-link" href="#app-view">Skip to main content</a>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Primary module navigation">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">CS</span>
+        <div>
+          <h1 class="brand-title">CampusSphere AI</h1>
+          <p class="brand-subtitle">Campus OS v1.0</p>
+        </div>
+      </div>
+      <nav id="module-nav" class="module-nav" aria-label="Campus modules"></nav>
+    </aside>
+
+    <div class="workspace">
+      <header class="topbar">
+        <div class="topbar-search">
+          <label for="global-search" class="sr-only">Search modules or records</label>
+          <input id="global-search" type="search" placeholder="Search modules, courses, students, or AI actions..." />
+        </div>
+        <div class="topbar-actions">
+          <span id="session-badge" class="badge badge-neutral">Guest Mode</span>
+          <button id="theme-toggle" type="button" class="btn btn-secondary" aria-label="Toggle color theme">Theme</button>
+        </div>
+      </header>
+
+      <main id="app-view" class="main-content" tabindex="-1">
+        <section class="hero-card">
+          <h2>Welcome to CampusSphere AI</h2>
+          <p>Unified academic intelligence, student operations, and campus services across 25 integrated modules.</p>
+          <div id="overview-metrics" class="stats-grid"></div>
+        </section>
+      </main>
+    </div>
+  </div>
+  <div id="toast-region" class="toast-region" role="status" aria-live="polite"></div>
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>

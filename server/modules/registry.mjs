@@ -1,0 +1,13 @@
+/**
+ * Central module registry for CampusSphere AI.
+ * Each module registers its metadata and HTTP routes cleanly as modules are added.
+ */
+export const REGISTERED_MODULES = [];
+
+export function registerModules(router, context) {
+  for (const mod of REGISTERED_MODULES) {
+    if (typeof mod.registerRoutes === 'function') {
+      mod.registerRoutes(router, context);
+    }
+  }
+}
