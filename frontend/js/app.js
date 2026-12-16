@@ -10,6 +10,7 @@ import { coursesViewModule } from './modules/courses.view.js';
 import { sectionsViewModule } from './modules/sections.view.js';
 import { enrollmentViewModule } from './modules/enrollment.view.js';
 import { attendanceViewModule } from './modules/attendance.view.js';
+import { assignmentsViewModule } from './modules/assignments.view.js';
 
 export const FRONTEND_MODULES = [
   authViewModule,
@@ -20,6 +21,7 @@ export const FRONTEND_MODULES = [
   sectionsViewModule,
   enrollmentViewModule,
   attendanceViewModule,
+  assignmentsViewModule,
 ];
 
 export const apiClient = new ApiClient('', () => appState.get('token'));
