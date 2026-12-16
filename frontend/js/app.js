@@ -6,12 +6,14 @@ import { authViewModule } from './modules/auth.view.js';
 import { rbacViewModule } from './modules/rbac.view.js';
 import { profilesViewModule } from './modules/profiles.view.js';
 import { departmentsViewModule } from './modules/departments.view.js';
+import { coursesViewModule } from './modules/courses.view.js';
 
 export const FRONTEND_MODULES = [
   authViewModule,
   rbacViewModule,
   profilesViewModule,
   departmentsViewModule,
+  coursesViewModule,
 ];
 
 export const apiClient = new ApiClient('', () => appState.get('token'));
