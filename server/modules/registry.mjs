@@ -22,6 +22,7 @@ import { financeModule } from './finance/finance.routes.mjs';
 import { careerModule } from './career/career.routes.mjs';
 import { researchModule } from './research/research.routes.mjs';
 import { analyticsModule } from './analytics/analytics.routes.mjs';
+import { adminModule } from './admin/admin.routes.mjs';
 
 /**
  * Central module registry for CampusSphere AI.
@@ -52,6 +53,7 @@ export const REGISTERED_MODULES = [
   careerModule,
   researchModule,
   analyticsModule,
+  adminModule,
 ];
 
 export function registerModules(router, context) {
