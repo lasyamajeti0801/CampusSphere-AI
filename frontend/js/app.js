@@ -25,6 +25,7 @@ import { housingViewModule } from './modules/housing.view.js';
 import { financeViewModule } from './modules/finance.view.js';
 import { careerViewModule } from './modules/career.view.js';
 import { researchViewModule } from './modules/research.view.js';
+import { analyticsViewModule } from './modules/analytics.view.js';
 
 export const FRONTEND_MODULES = [
   authViewModule,
@@ -50,6 +51,7 @@ export const FRONTEND_MODULES = [
   financeViewModule,
   careerViewModule,
   researchViewModule,
+  analyticsViewModule,
 ];
 
 export const apiClient = new ApiClient('', () => appState.get('token'));
