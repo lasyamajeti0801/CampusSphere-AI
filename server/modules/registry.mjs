@@ -1,4 +1,5 @@
 import { authModule } from './auth/auth.routes.mjs';
+import { rbacModule } from './rbac/rbac.routes.mjs';
 
 /**
  * Central module registry for CampusSphere AI.
@@ -6,6 +7,7 @@ import { authModule } from './auth/auth.routes.mjs';
  */
 export const REGISTERED_MODULES = [
   authModule,
+  rbacModule,
 ];
 
 export function registerModules(router, context) {
