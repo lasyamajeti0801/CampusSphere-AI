@@ -5,11 +5,13 @@ import { renderStatCards, escapeHtml } from './core/components.js';
 import { authViewModule } from './modules/auth.view.js';
 import { rbacViewModule } from './modules/rbac.view.js';
 import { profilesViewModule } from './modules/profiles.view.js';
+import { departmentsViewModule } from './modules/departments.view.js';
 
 export const FRONTEND_MODULES = [
   authViewModule,
   rbacViewModule,
   profilesViewModule,
+  departmentsViewModule,
 ];
 
 export const apiClient = new ApiClient('', () => appState.get('token'));
