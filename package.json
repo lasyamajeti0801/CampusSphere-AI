@@ -1,0 +1,27 @@
+{
+  "name": "campussphere-ai",
+  "version": "1.0.0",
+  "description": "CampusSphere AI - Comprehensive AI-powered University Campus Operating System across 25 integrated academic, operational, and intelligence modules.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "start": "node server/index.mjs",
+    "migrate": "node server/scripts/migrate.mjs",
+    "seed": "node server/scripts/seed.mjs",
+    "test": "node server/scripts/test-runner.mjs",
+    "test:unit": "node server/scripts/test-runner.mjs unit",
+    "test:integration": "node server/scripts/test-runner.mjs integration",
+    "lint": "node server/scripts/lint.mjs"
+  },
+  "keywords": [
+    "campus-management",
+    "ai-advisor",
+    "university-erp",
+    "lms",
+    "sqlite",
+    "nodejs"
+  ],
+  "license": "MIT"
+}
