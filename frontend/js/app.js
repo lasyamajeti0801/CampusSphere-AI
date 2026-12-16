@@ -14,6 +14,7 @@ import { assignmentsViewModule } from './modules/assignments.view.js';
 import { gradebookViewModule } from './modules/gradebook.view.js';
 import { aiAdvisorViewModule } from './modules/ai-advisor.view.js';
 import { aiTutorViewModule } from './modules/ai-tutor.view.js';
+import { lmsContentViewModule } from './modules/lms-content.view.js';
 
 export const FRONTEND_MODULES = [
   authViewModule,
@@ -28,6 +29,7 @@ export const FRONTEND_MODULES = [
   gradebookViewModule,
   aiAdvisorViewModule,
   aiTutorViewModule,
+  lmsContentViewModule,
 ];
 
 export const apiClient = new ApiClient('', () => appState.get('token'));
