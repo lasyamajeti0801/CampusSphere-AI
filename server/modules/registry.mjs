@@ -13,6 +13,7 @@ import { aiTutorModule } from './ai-tutor/ai-tutor.routes.mjs';
 import { lmsContentModule } from './lms-content/lms-content.routes.mjs';
 import { discussionsModule } from './discussions/discussions.routes.mjs';
 import { messagingModule } from './messaging/messaging.routes.mjs';
+import { notificationsModule } from './notifications/notifications.routes.mjs';
 
 /**
  * Central module registry for CampusSphere AI.
@@ -34,6 +35,7 @@ export const REGISTERED_MODULES = [
   lmsContentModule,
   discussionsModule,
   messagingModule,
+  notificationsModule,
 ];
 
 export function registerModules(router, context) {
