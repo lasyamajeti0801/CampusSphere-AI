@@ -3,6 +3,7 @@ import { rbacModule } from './rbac/rbac.routes.mjs';
 import { profilesModule } from './profiles/profiles.routes.mjs';
 import { departmentsModule } from './departments/departments.routes.mjs';
 import { coursesModule } from './courses/courses.routes.mjs';
+import { sectionsModule } from './sections/sections.routes.mjs';
 
 /**
  * Central module registry for CampusSphere AI.
@@ -14,6 +15,7 @@ export const REGISTERED_MODULES = [
   profilesModule,
   departmentsModule,
   coursesModule,
+  sectionsModule,
 ];
 
 export function registerModules(router, context) {
