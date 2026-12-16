@@ -3,9 +3,11 @@ import { appState } from './core/state.js';
 import { SpaRouter } from './core/router.js';
 import { renderStatCards, escapeHtml } from './core/components.js';
 import { authViewModule } from './modules/auth.view.js';
+import { rbacViewModule } from './modules/rbac.view.js';
 
 export const FRONTEND_MODULES = [
   authViewModule,
+  rbacViewModule,
 ];
 
 export const apiClient = new ApiClient('', () => appState.get('token'));
