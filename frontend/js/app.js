@@ -4,10 +4,12 @@ import { SpaRouter } from './core/router.js';
 import { renderStatCards, escapeHtml } from './core/components.js';
 import { authViewModule } from './modules/auth.view.js';
 import { rbacViewModule } from './modules/rbac.view.js';
+import { profilesViewModule } from './modules/profiles.view.js';
 
 export const FRONTEND_MODULES = [
   authViewModule,
   rbacViewModule,
+  profilesViewModule,
 ];
 
 export const apiClient = new ApiClient('', () => appState.get('token'));
