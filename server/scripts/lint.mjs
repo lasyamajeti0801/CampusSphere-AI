@@ -1,6 +1,9 @@
 import { readdirSync, statSync } from 'node:fs';
 import { join, resolve } from 'node:path';
-import { spawnSync } from 'node:child_process';
+import { execFile } from 'node:child_process';
+import { promisify } from 'node:util';
+
+const execFileAsync = promisify(execFile);
 
 function collectJsFiles(dir, acc = []) {
   for (const entry of readdirSync(dir)) {
@@ -29,12 +32,19 @@ const roots = ['server', 'frontend', 'tests']
 const files = roots.flatMap((root) => collectJsFiles(root));
 let failures = 0;
 
-for (const file of files) {
-  const res = spawnSync(process.execPath, ['--check', file], { encoding: 'utf8' });
-  if (res.status !== 0) {
-    failures += 1;
-    console.error(`Syntax check failed: ${file}\n${res.stderr}`);
-  }
+const CONCURRENCY = 16;
+for (let i = 0; i < files.length; i += CONCURRENCY) {
+  const batch = files.slice(i, i + CONCURRENCY);
+  await Promise.all(
+    batch.map(async (file) => {
+      try {
+        await execFileAsync(process.execPath, ['--check', file], { encoding: 'utf8' });
+      } catch (err) {
+        failures += 1;
+        console.error(`Syntax check failed: ${file}\n${err.stderr || err.message}`);
+      }
+    }),
+  );
 }
 
 if (failures > 0) {
