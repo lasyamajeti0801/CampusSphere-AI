@@ -21,6 +21,7 @@ import { notificationsViewModule } from './modules/notifications.view.js';
 import { calendarViewModule } from './modules/calendar.view.js';
 import { eventsViewModule } from './modules/events.view.js';
 import { libraryViewModule } from './modules/library.view.js';
+import { housingViewModule } from './modules/housing.view.js';
 
 export const FRONTEND_MODULES = [
   authViewModule,
@@ -42,6 +43,7 @@ export const FRONTEND_MODULES = [
   calendarViewModule,
   eventsViewModule,
   libraryViewModule,
+  housingViewModule,
 ];
 
 export const apiClient = new ApiClient('', () => appState.get('token'));
