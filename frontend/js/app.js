@@ -2,8 +2,11 @@ import { ApiClient } from './core/api.js';
 import { appState } from './core/state.js';
 import { SpaRouter } from './core/router.js';
 import { renderStatCards, escapeHtml } from './core/components.js';
+import { authViewModule } from './modules/auth.view.js';
 
-export const FRONTEND_MODULES = [];
+export const FRONTEND_MODULES = [
+  authViewModule,
+];
 
 export const apiClient = new ApiClient('', () => appState.get('token'));
 
