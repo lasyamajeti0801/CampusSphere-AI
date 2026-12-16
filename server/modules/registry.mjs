@@ -7,6 +7,7 @@ import { sectionsModule } from './sections/sections.routes.mjs';
 import { enrollmentModule } from './enrollment/enrollment.routes.mjs';
 import { attendanceModule } from './attendance/attendance.routes.mjs';
 import { assignmentsModule } from './assignments/assignments.routes.mjs';
+import { gradebookModule } from './gradebook/gradebook.routes.mjs';
 
 /**
  * Central module registry for CampusSphere AI.
@@ -22,6 +23,7 @@ export const REGISTERED_MODULES = [
   enrollmentModule,
   attendanceModule,
   assignmentsModule,
+  gradebookModule,
 ];
 
 export function registerModules(router, context) {
