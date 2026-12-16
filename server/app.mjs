@@ -112,6 +112,7 @@ export function createApp(overrides = {}) {
     },
     close() {
       return new Promise((resolveClose) => {
+        server.closeAllConnections?.();
         server.close(() => {
           try {
             db.close();
