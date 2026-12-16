@@ -1,0 +1,15 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { join } from 'node:path';
+import { createDatabase } from '../../server/db/connection.mjs';
+import { runMigrations } from '../../server/db/migrator.mjs';
+import { AttendanceRepository } from '../../server/modules/attendance/attendance.repo.mjs';
+
+test('attendance schema: migration applies cleanly and repository instantiates', () => {
+  const db = createDatabase(':memory:');
+  const result = runMigrations(db, join(process.cwd(), 'server', 'migrations'));
+  assert.ok(result.applied.includes('08_attendance.sql'));
+  const repo = new AttendanceRepository(db);
+  assert.ok(repo.db);
+  db.close();
+});
