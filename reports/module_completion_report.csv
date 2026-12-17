@@ -1,0 +1,26 @@
+module_num,module_id,module_name,total_prs,merged_core_prs,open_enhancement_prs,pr_commits,schema_status,backend_status,frontend_status,test_status
+01,auth,Authentication & Identity Management,8,4,4,17,implemented_and_migrated,implemented,implemented,passed
+02,rbac,Role-Based Access Control & Campus Permissions,8,4,4,17,implemented_and_migrated,implemented,implemented,passed
+03,profiles,Student & Faculty Directory Profiles,8,4,4,17,implemented_and_migrated,implemented,implemented,passed
+04,departments,Academic Departments & Programs,8,4,4,17,implemented_and_migrated,implemented,implemented,passed
+05,courses,Course Catalog & Prerequisites,8,4,4,17,implemented_and_migrated,implemented,implemented,passed
+06,sections,Term Scheduling & Course Sections,8,4,4,17,implemented_and_migrated,implemented,implemented,passed
+07,enrollment,Course Registration & Waitlist Engine,8,4,4,17,implemented_and_migrated,implemented,implemented,passed
+08,attendance,Smart Attendance & Check-in Tracking,8,4,4,17,implemented_and_migrated,implemented,implemented,passed
+09,assignments,Assignments & Rubric Submissions,8,4,4,17,implemented_and_migrated,implemented,implemented,passed
+10,gradebook,Gradebook & GPA Analytics,8,4,4,17,implemented_and_migrated,implemented,implemented,passed
+11,ai-advisor,AI Academic Advisor & Degree Planner,8,4,4,17,implemented_and_migrated,implemented,implemented,passed
+12,ai-tutor,AI Study Assistant & Concept Explainer,8,4,4,17,implemented_and_migrated,implemented,implemented,passed
+13,lms-content,Learning Materials & Module Repository,8,4,4,17,implemented_and_migrated,implemented,implemented,passed
+14,discussions,Campus Forums & Course Discussions,8,4,4,17,implemented_and_migrated,implemented,implemented,passed
+15,messaging,Real-Time Campus Messaging & Announcements,8,4,4,17,implemented_and_migrated,implemented,implemented,passed
+16,notifications,Notification Center & Digest Engine,8,4,4,17,implemented_and_migrated,implemented,implemented,passed
+17,calendar,Unified Academic Calendar & Deadlines,8,4,4,17,implemented_and_migrated,implemented,implemented,passed
+18,events,Campus Events & Club Management,8,4,4,17,implemented_and_migrated,implemented,implemented,passed
+19,library,Digital Library & Resource Reservations,8,4,4,17,implemented_and_migrated,implemented,implemented,passed
+20,housing,Campus Housing & Dining Services,8,4,4,17,implemented_and_migrated,implemented,implemented,passed
+21,finance,"Tuition Billing, Aid & Payments",8,4,4,17,implemented_and_migrated,implemented,implemented,passed
+22,career,Career Services & Internship Matching,8,4,4,17,implemented_and_migrated,implemented,implemented,passed
+23,research,Research Labs & Grant Collaboration,8,4,4,17,implemented_and_migrated,implemented,implemented,passed
+24,analytics,Institutional Analytics & Retention Risk,8,4,4,17,implemented_and_migrated,implemented,implemented,passed
+25,admin,"System Administration, Audit Logs & AI Governance",8,4,4,17,implemented_and_migrated,implemented,implemented,passed

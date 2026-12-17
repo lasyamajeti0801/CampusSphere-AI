@@ -1,0 +1,8 @@
+metric,planned,actual
+modules_implemented,25,25
+open_pull_requests,100,100
+closed_pull_requests,100,100
+merged_pull_requests,100,100
+total_pull_requests,200,200
+main_branch_commits,300+,330
+all_branch_commits,400-600,530
